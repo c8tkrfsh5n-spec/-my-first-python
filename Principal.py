@@ -1,5 +1,11 @@
 name = input("What is your name? ")
 age = int(input("How old are you? "))
-
 print("Hello " + name)
-print("In 5 years you will be", age + 5)
+if age<18:
+    print("You are young 😄")
+else:
+    print("You are an adult😎") 
+color = input("What is your favorite color? ")
+print("Ohh me to i like"+ color + "😍" )
+dream = input("What is your dream ? ")
+print("wow"+ dream +"It's something very nice, I hope you do it")
