@@ -4,7 +4,7 @@ print("Hello " + name)
 if age<18:
     print("You are young 😄")
 elif age<30:
-    print("Your are still young 😅")
+    print("You are still young 😅")
 else:
     print("You are an adult😎") 
 color = input("What is your favorite color? ")
